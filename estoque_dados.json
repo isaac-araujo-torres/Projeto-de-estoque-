@@ -1,0 +1,12 @@
+{
+  "produtos": {
+    "1": {
+      "nome": "arroz",
+      "categoria": "alimento",
+      "preco": 32.0,
+      "quantidade": 50
+    }
+  },
+  "historico": [],
+  "proximo_id": 2
+}
